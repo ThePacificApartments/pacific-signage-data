@@ -1,29 +1,25 @@
 {
- "built": "2026-12-02T04:31",
- "audit": "2026-12-01",
- "auditLabel": "Tuesday 1 December",
- "day": "2026-12-02",
- "dayLabel": "Wed 2 Dec",
- "arriving": 10.0,
- "departing": 5.0,
- "inHouse": 24.0,
- "occTonight": 75.0,
+ "built": "2026-12-03T04:31",
+ "audit": "2026-12-02",
+ "auditLabel": "Wednesday 2 December",
+ "day": "2026-12-03",
+ "dayLabel": "Thu 3 Dec",
+ "arriving": 13.0,
+ "departing": 14.0,
+ "inHouse": 23.0,
+ "occTonight": 72.7,
  "ooo": 1.0,
  "inventory": 33,
  "occ": {
-  "last": 59.4,
-  "mtd": 59.4,
-  "next7": 64.0
+  "last": 78.1,
+  "mtd": 68.8,
+  "next7": 63.8
  },
- "lastSold": 19.0,
+ "lastSold": 25.0,
  "lastAvail": 32.0,
- "mtdNights": 19.0,
+ "mtdNights": 44.0,
  "snap": "2026-12-02",
  "nights": [
-  {
-   "d": "2026-12-02",
-   "rooms": 24.0
-  },
   {
    "d": "2026-12-03",
    "rooms": 23.0
@@ -103,13 +99,17 @@
   {
    "d": "2026-12-22",
    "rooms": 10.0
+  },
+  {
+   "d": "2026-12-23",
+   "rooms": 14.0
   }
  ],
  "months": [
   {
    "name": "December",
-   "occ": 59.1,
-   "nights": 586,
+   "occ": 59.2,
+   "nights": 587,
    "note": "stayed + booked"
   },
   {
@@ -126,9 +126,9 @@
   }
  ],
  "mtd": {
-  "guests": 39.0,
-  "bookings": 12.0,
-  "cancellations": 2.0,
-  "oooNights": 1.0
+  "guests": 52.0,
+  "bookings": 25.0,
+  "cancellations": 3.0,
+  "oooNights": 2.0
  }
 }

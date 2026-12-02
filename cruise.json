@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T16:00:52+00:00",
+ "generated": "2026-12-02T16:01:18+00:00",
  "source": "https://www.port-tauranga.co.nz/operations/cruise-ship-schedules/",
  "visits": [
   {
@@ -30,7 +30,7 @@
    "loa": 347,
    "gt": 168666,
    "date": "2026-12-06",
-   "eta": "07:25",
+   "eta": "06:40",
    "etd": "17:45",
    "pax": 4905,
    "line": "Royal Caribbean",
@@ -42,7 +42,7 @@
    "gt": 47842,
    "date": "2026-12-08",
    "eta": "07:45",
-   "etd": "17:00",
+   "etd": "17:55",
    "pax": 954,
    "line": "Viking",
    "img": "ships/viking-venus.jpg",
@@ -76,8 +76,8 @@
    "loa": 213,
    "gt": 40844,
    "date": "2026-12-19",
-   "eta": "08:00",
-   "etd": "20:00",
+   "eta": "08:15",
+   "etd": "20:05",
    "pax": 623,
    "line": "Silversea",
    "img": "ships/silver-moon.jpg",
@@ -111,7 +111,7 @@
    "gt": 107517,
    "date": "2026-12-29",
    "eta": "07:25",
-   "etd": "18:00",
+   "etd": "18:15",
    "pax": 3006,
    "line": "Princess Cruises",
    "img": "ships/grand-princess.jpg"

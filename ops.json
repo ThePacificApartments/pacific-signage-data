@@ -6,7 +6,7 @@
  "dayLabel": "Thu 3 Dec",
  "arriving": 13.0,
  "departing": 14.0,
- "inHouse": 23.0,
+ "inHouse": 24.0,
  "occTonight": 72.7,
  "ooo": 1.0,
  "inventory": 33,
@@ -18,11 +18,11 @@
  "lastSold": 25.0,
  "lastAvail": 32.0,
  "mtdNights": 44.0,
- "snap": "2026-12-02",
+ "snap": "2026-12-03",
  "nights": [
   {
    "d": "2026-12-03",
-   "rooms": 23.0
+   "rooms": 24.0
   },
   {
    "d": "2026-12-04",
@@ -30,7 +30,7 @@
   },
   {
    "d": "2026-12-05",
-   "rooms": 26.0
+   "rooms": 27.0
   },
   {
    "d": "2026-12-06",
@@ -38,15 +38,15 @@
   },
   {
    "d": "2026-12-07",
-   "rooms": 14.0
+   "rooms": 16.0
   },
   {
    "d": "2026-12-08",
-   "rooms": 19.0
+   "rooms": 21.0
   },
   {
    "d": "2026-12-09",
-   "rooms": 16.0
+   "rooms": 17.0
   },
   {
    "d": "2026-12-10",
@@ -54,11 +54,11 @@
   },
   {
    "d": "2026-12-11",
-   "rooms": 24.0
+   "rooms": 25.0
   },
   {
    "d": "2026-12-12",
-   "rooms": 26.0
+   "rooms": 27.0
   },
   {
    "d": "2026-12-13",
@@ -70,7 +70,7 @@
   },
   {
    "d": "2026-12-15",
-   "rooms": 8.0
+   "rooms": 9.0
   },
   {
    "d": "2026-12-16",
@@ -108,20 +108,20 @@
  "months": [
   {
    "name": "December",
-   "occ": 59.2,
-   "nights": 587,
+   "occ": 60.2,
+   "nights": 597,
    "note": "stayed + booked"
   },
   {
    "name": "January",
-   "occ": 48.6,
-   "nights": 482,
+   "occ": 49.5,
+   "nights": 491,
    "note": "on the books"
   },
   {
    "name": "February",
-   "occ": 19.1,
-   "nights": 171,
+   "occ": 19.4,
+   "nights": 174,
    "note": "on the books"
   }
  ],

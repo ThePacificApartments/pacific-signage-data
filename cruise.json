@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T16:00:55+00:00",
+ "generated": "2026-12-05T16:00:55+00:00",
  "source": "https://www.port-tauranga.co.nz/operations/cruise-ship-schedules/",
  "visits": [
   {
@@ -19,8 +19,8 @@
    "loa": 95,
    "gt": 5516,
    "date": "2026-12-05",
-   "eta": "06:40",
-   "etd": "17:30",
+   "eta": "06:31",
+   "etd": "17:27",
    "pax": 120,
    "line": "Coral Expeditions",
    "img": "ships/coral-adventurer.jpg"

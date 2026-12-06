@@ -1,43 +1,7 @@
 {
- "generated": "2026-11-29T21:58:35+00:00",
+ "generated": "2026-12-06T22:08:46+00:00",
  "source": "https://bayofplentynz.com/events/",
  "events": [
-  {
-   "title": "Glen Hansard Tribute Night | Under the Stars Fundraiser",
-   "start": "2026-12-04",
-   "when": "Fri 4 Dec · 7pm–11pm",
-   "venue": "Totara Street, Mount Maunganui",
-   "desc": "**A Glen Hansard tribute night at Totara Street, Mount Maunganui on Friday 4 December: local musicians celebrate the music of The Frames, The Swell Season and Glen’s…",
-   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2240332-955764-35.png",
-   "featured": false
-  },
-  {
-   "title": "Christmas in the Park",
-   "start": "2026-12-05",
-   "when": "Sat 5 Dec · 10am–4pm",
-   "venue": "Soper Reserve, Mount Maunganui",
-   "desc": "Tauranga’s Christmas in the Park is an annual community focussed Christmas fundraising event 5th December, 10am - 4pm, Soper Reserve Christmas markets, Street food, Live…",
-   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2248318-959112-35.jpg",
-   "featured": false
-  },
-  {
-   "title": "SoundSwell Summer Concert",
-   "start": "2026-12-05",
-   "when": "Sat 5 Dec · 6:30pm–8:30pm",
-   "venue": "Lodge Ave, Mount Maunganui",
-   "desc": "Three SoundSwell choirs, fab local musicians and one awesome evening of music.",
-   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2249972-959894-35.jpg",
-   "featured": false
-  },
-  {
-   "title": "Corrosive Moses, Kincaid & Spud",
-   "start": "2026-12-05",
-   "when": "Sat 5 Dec · 8pm",
-   "venue": "Maunganui Road, Mount Maunganui",
-   "desc": "Go for a surf, have an afternoon BBQ and then head into The Mount Tavern with your mates to check out some of the amazing local musical talent that we will be serving up…",
-   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2247753-958872-7.jpg",
-   "featured": false
-  },
   {
    "title": "Shining Armour",
    "start": "2026-12-08",
@@ -45,6 +9,15 @@
    "venue": "Marlin Street, Mount Maunganui",
    "desc": "Live Music, Live Dance, Interactive Dance, raffles Indie Pop Rock Hop Music from AJSCeleste. Music release.",
    "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2245367-957855-35.jpg?v=5",
+   "featured": false
+  },
+  {
+   "title": "Shamanic Sound Journey - Fire Ceremony and Cacao",
+   "start": "2026-12-09",
+   "when": "Wed 9 Dec · 6:30pm–9pm",
+   "venue": "Matapihi Station Road, Mount Maunganui",
+   "desc": "This is a two and a half hour Sacred Fire Ceremony and Shamanic Sound Journey with cacao.",
+   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2250700-960215-35.jpg",
    "featured": false
   },
   {
@@ -108,6 +81,15 @@
    "venue": "Totara Street, Mount Maunganui",
    "desc": "**Joel Shadbolt & The RnBeast headline the Summer Kick-Off at Totara Street, Mount Maunganui on Saturday 19 December – a massive night of live music in Tauranga with The…",
    "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2240335-955767-35.png",
+   "featured": false
+  },
+  {
+   "title": "White Ferns v Bangladesh ODI",
+   "start": "2026-12-21",
+   "when": "Mon 21 Dec · 11am–10pm",
+   "venue": "Blake Park, Mount Maunganui",
+   "desc": "The summer. The excitement. The WHITE FERNS.",
+   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2252630-960989-35.jpg?v=3",
    "featured": false
   },
   {
@@ -192,6 +174,15 @@
    "featured": false
   },
   {
+   "title": "Live at the Village Green",
+   "start": "2027-01-16",
+   "when": "Sat 16 Jan 2027 · 2:30pm–9pm",
+   "venue": "Blake Park, Mount Maunganui",
+   "desc": "THE MOUNT HAS A BRAND NEW CONCERT VENUE!",
+   "image": "https://cdn.eventfinda.co.nz/images/global/sample-images/sample-images-concerts-35.webp?b",
+   "featured": false
+  },
+  {
    "title": "Calley Homes Womens Triathlon",
    "start": "2027-02-14",
    "when": "Sun 14 Feb 2027 · 7am–11am",
@@ -206,7 +197,16 @@
    "when": "Sun 14 Feb 2027 · 6pm–10pm",
    "venue": "Totara Street, Mount Maunganui",
    "desc": "Avalanche City is the musical project of New Zealand songwriter Dave Baxter, bringing together infectious melodies, heartfelt songwriting and a signature sound.",
-   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2247951-958948-35.png",
+   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2252256-958948-35.png",
+   "featured": false
+  },
+  {
+   "title": "Rob Cope - Mount Maunganui Intermediate",
+   "start": "2027-02-17",
+   "when": "Wed 17 Feb 2027 · 6:30pm–8:30pm",
+   "venue": "Lodge Avenue, Mount Maunganui",
+   "desc": "Rob Cope is one of Aotearoa/New Zealand's leading parent educators in online safety, dedicated to keeping our tamariki and rangatahi safer in the digital world.",
+   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2252985-961113-7.png?v=3",
    "featured": false
   },
   {

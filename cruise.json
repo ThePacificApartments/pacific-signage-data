@@ -1,19 +1,7 @@
 {
- "generated": "2026-12-05T16:00:55+00:00",
+ "generated": "2026-12-06T16:00:58+00:00",
  "source": "https://www.port-tauranga.co.nz/operations/cruise-ship-schedules/",
  "visits": [
-  {
-   "ship": "Viking Venus",
-   "loa": 228,
-   "gt": 47842,
-   "date": "2026-12-04",
-   "eta": "09:25",
-   "etd": "17:55",
-   "pax": 954,
-   "line": "Viking",
-   "img": "ships/viking-venus.jpg",
-   "note": "Photo: sister ship Viking Star"
-  },
   {
    "ship": "Coral Adventurer",
    "loa": 95,
@@ -30,8 +18,8 @@
    "loa": 347,
    "gt": 168666,
    "date": "2026-12-06",
-   "eta": "06:40",
-   "etd": "17:45",
+   "eta": "06:48",
+   "etd": "17:40",
    "pax": 4905,
    "line": "Royal Caribbean",
    "img": "ships/anthem-of-the-seas.jpg"

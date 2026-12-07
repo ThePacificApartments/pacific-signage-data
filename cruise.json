@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-06T16:00:58+00:00",
+ "generated": "2026-12-07T16:01:39+00:00",
  "source": "https://www.port-tauranga.co.nz/operations/cruise-ship-schedules/",
  "visits": [
-  {
-   "ship": "Coral Adventurer",
-   "loa": 95,
-   "gt": 5516,
-   "date": "2026-12-05",
-   "eta": "06:31",
-   "etd": "17:27",
-   "pax": 120,
-   "line": "Coral Expeditions",
-   "img": "ships/coral-adventurer.jpg"
-  },
   {
    "ship": "Anthem of the Seas",
    "loa": 347,
@@ -29,7 +18,7 @@
    "loa": 228,
    "gt": 47842,
    "date": "2026-12-08",
-   "eta": "07:45",
+   "eta": "07:25",
    "etd": "17:55",
    "pax": 954,
    "line": "Viking",
@@ -41,8 +30,8 @@
    "loa": 213,
    "gt": 40844,
    "date": "2026-12-09",
-   "eta": "08:05",
-   "etd": "18:00",
+   "eta": "07:55",
+   "etd": "18:20",
    "pax": 623,
    "line": "Silversea",
    "img": "ships/silver-moon.jpg",
@@ -121,7 +110,7 @@
    "loa": 269,
    "gt": 75904,
    "date": "2027-01-02",
-   "eta": "05:30",
+   "eta": "05:05",
    "etd": "16:45",
    "pax": 2639,
    "line": "Norwegian Cruise Line",
@@ -287,8 +276,8 @@
    "loa": 228,
    "gt": 47842,
    "date": "2027-01-29",
-   "eta": "07:15",
-   "etd": "18:15",
+   "eta": "09:43",
+   "etd": "18:18",
    "pax": 954,
    "line": "Viking",
    "img": "ships/viking-venus.jpg",
@@ -552,6 +541,18 @@
    "img": "ships/norwegian-spirit.jpg"
   },
   {
+   "ship": "Viking Venus",
+   "loa": 228,
+   "gt": 47842,
+   "date": "2027-03-02",
+   "eta": "05:13",
+   "etd": "17:00",
+   "pax": 954,
+   "line": "Viking",
+   "img": "ships/viking-venus.jpg",
+   "note": "Photo: sister ship Viking Star"
+  },
+  {
    "ship": "Europa 2",
    "loa": 226,
    "gt": 42830,
@@ -561,18 +562,6 @@
    "pax": 544,
    "line": "Hapag-Lloyd Cruises",
    "img": "ships/europa-2.jpg"
-  },
-  {
-   "ship": "Viking Venus",
-   "loa": 228,
-   "gt": 47842,
-   "date": "2027-03-02",
-   "eta": "08:45",
-   "etd": "17:00",
-   "pax": 954,
-   "line": "Viking",
-   "img": "ships/viking-venus.jpg",
-   "note": "Photo: sister ship Viking Star"
   },
   {
    "ship": "Royal Princess",

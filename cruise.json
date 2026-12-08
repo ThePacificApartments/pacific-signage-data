@@ -1,24 +1,13 @@
 {
- "generated": "2026-12-07T16:01:39+00:00",
+ "generated": "2026-12-08T16:00:50+00:00",
  "source": "https://www.port-tauranga.co.nz/operations/cruise-ship-schedules/",
  "visits": [
-  {
-   "ship": "Anthem of the Seas",
-   "loa": 347,
-   "gt": 168666,
-   "date": "2026-12-06",
-   "eta": "06:48",
-   "etd": "17:40",
-   "pax": 4905,
-   "line": "Royal Caribbean",
-   "img": "ships/anthem-of-the-seas.jpg"
-  },
   {
    "ship": "Viking Venus",
    "loa": 228,
    "gt": 47842,
    "date": "2026-12-08",
-   "eta": "07:25",
+   "eta": "07:20",
    "etd": "17:55",
    "pax": 954,
    "line": "Viking",

@@ -1,28 +1,6 @@
 {
- "built": "2026-12-09T04:31",
+ "built": "2026-12-10T00:00",
  "housekeeping": [
-  {
-   "d": "2026-12-09",
-   "in": {
-    "Deluxe 1 Bed": 2,
-    "Deluxe 2 Bed": 2,
-    "Executive 3 Bed": 1,
-    "Executive 2 Bed": 1,
-    "Superior 1 Bed": 1,
-    "Studio": 5
-   },
-   "out": {
-    "Deluxe 1 Bed": 2,
-    "Deluxe 2 Bed": 8,
-    "Executive 2 Bed": 2,
-    "Superior 1 Bed": 2,
-    "Studio": 5
-   },
-   "mid": {
-    "Deluxe 2 Bed": 1,
-    "Superior 1 Bed": 1
-   }
-  },
   {
    "d": "2026-12-10",
    "in": {
@@ -227,12 +205,18 @@
    "in": {},
    "out": {},
    "mid": {}
+  },
+  {
+   "d": "2026-12-23",
+   "in": {},
+   "out": {},
+   "mid": {}
   }
  ],
  "hkAsOf": "2026-12-09",
  "midStay": "rms",
  "ops": {
-  "built": "2026-12-09T04:31",
+  "built": "2026-12-10T00:00",
   "audit": "2026-12-08",
   "auditLabel": "Tuesday 8 December",
   "day": "2026-12-09",

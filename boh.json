@@ -9,14 +9,14 @@
     "Executive 3 Bed": 3,
     "Executive 2 Bed": 1,
     "Superior 1 Bed": 4,
-    "Studio": 3
+    "Studio": 4
    },
    "out": {
     "Deluxe 1 Bed": 2,
     "Deluxe 2 Bed": 5,
     "Executive 3 Bed": 1,
     "Superior 1 Bed": 1,
-    "Studio": 2
+    "Studio": 4
    },
    "mid": {}
   },
@@ -34,7 +34,7 @@
     "Executive 3 Bed": 1,
     "Executive 2 Bed": 2,
     "Superior 1 Bed": 1,
-    "Studio": 3
+    "Studio": 4
    },
    "mid": {
     "Superior 2 Bed": 1
@@ -43,6 +43,7 @@
   {
    "d": "2026-12-13",
    "in": {
+    "Deluxe 1 Bed": 1,
     "Deluxe 2 Bed": 1,
     "Studio": 2
    },
@@ -65,6 +66,7 @@
     "Studio": 3
    },
    "out": {
+    "Deluxe 1 Bed": 1,
     "Deluxe 2 Bed": 2,
     "Executive 2 Bed": 1,
     "Studio": 1,
@@ -96,7 +98,7 @@
     "Executive 3 Bed": 1,
     "Executive 2 Bed": 1,
     "Superior 1 Bed": 3,
-    "Studio": 2
+    "Studio": 1
    },
    "out": {
     "Deluxe 1 Bed": 2,
@@ -111,13 +113,13 @@
    "in": {
     "Deluxe 1 Bed": 1,
     "Deluxe 2 Bed": 1,
-    "Executive 3 Bed": 1,
+    "Executive 3 Bed": 2,
     "Executive 2 Bed": 1
    },
    "out": {
     "Deluxe 2 Bed": 1,
     "Superior 1 Bed": 2,
-    "Studio": 3
+    "Studio": 2
    },
    "mid": {}
   },
@@ -131,6 +133,7 @@
    },
    "out": {
     "Deluxe 2 Bed": 2,
+    "Executive 3 Bed": 1,
     "Executive 2 Bed": 2,
     "Superior 1 Bed": 2
    },
@@ -200,7 +203,7 @@
    "mid": {}
   }
  ],
- "hkAsOf": "2026-12-10",
+ "hkAsOf": "2026-12-11",
  "midStay": "rms",
  "ops": {
   "built": "2026-12-11T04:31",

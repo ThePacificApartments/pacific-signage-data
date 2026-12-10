@@ -1,19 +1,7 @@
 {
- "generated": "2026-12-09T16:04:14+00:00",
+ "generated": "2026-12-10T16:01:00+00:00",
  "source": "https://www.port-tauranga.co.nz/operations/cruise-ship-schedules/",
  "visits": [
-  {
-   "ship": "Viking Venus",
-   "loa": 228,
-   "gt": 47842,
-   "date": "2026-12-08",
-   "eta": "07:20",
-   "etd": "17:55",
-   "pax": 954,
-   "line": "Viking",
-   "img": "ships/viking-venus.jpg",
-   "note": "Photo: sister ship Viking Star"
-  },
   {
    "ship": "Silver Moon",
    "loa": 213,
@@ -123,7 +111,7 @@
    "gt": 113573,
    "date": "2027-01-08",
    "eta": "09:00",
-   "etd": "19:30",
+   "etd": "20:15",
    "pax": 3784,
    "line": "Carnival Cruise Line",
    "img": "ships/carnival-splendor.jpg"

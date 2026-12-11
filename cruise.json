@@ -1,19 +1,7 @@
 {
- "generated": "2026-12-10T16:01:00+00:00",
+ "generated": "2026-12-11T16:00:59+00:00",
  "source": "https://www.port-tauranga.co.nz/operations/cruise-ship-schedules/",
  "visits": [
-  {
-   "ship": "Silver Moon",
-   "loa": 213,
-   "gt": 40844,
-   "date": "2026-12-09",
-   "eta": "07:59",
-   "etd": "18:20",
-   "pax": 623,
-   "line": "Silversea",
-   "img": "ships/silver-moon.jpg",
-   "note": "Photo: sister ship Silver Muse"
-  },
   {
    "ship": "Azamara Pursuit",
    "loa": 181,

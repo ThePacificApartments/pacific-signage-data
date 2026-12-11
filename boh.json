@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T04:30",
+ "built": "2026-12-12T04:31",
  "housekeeping": [
   {
    "d": "2026-12-12",
@@ -196,14 +196,14 @@
  "hkAsOf": "2026-12-12",
  "midStay": "rms",
  "ops": {
-  "built": "2026-12-12T04:30",
+  "built": "2026-12-12T04:31",
   "audit": "2026-12-10",
   "auditLabel": "Thursday 10 December",
   "day": "2026-12-11",
   "dayLabel": "Fri 11 Dec",
   "arriving": 20.0,
   "departing": 13.0,
-  "inHouse": 27.0,
+  "inHouse": null,
   "occTonight": 81.8,
   "ooo": 2.0,
   "inventory": 33,
@@ -215,12 +215,8 @@
   "lastSold": 20.0,
   "lastAvail": 31.0,
   "mtdNights": 230.0,
-  "snap": "2026-12-11",
+  "snap": "2026-12-12",
   "nights": [
-   {
-    "d": "2026-12-11",
-    "rooms": 27.0
-   },
    {
     "d": "2026-12-12",
     "rooms": 29.0
@@ -231,27 +227,27 @@
    },
    {
     "d": "2026-12-14",
-    "rooms": 10.0
+    "rooms": 13.0
    },
    {
     "d": "2026-12-15",
-    "rooms": 11.0
+    "rooms": 13.0
    },
    {
     "d": "2026-12-16",
-    "rooms": 17.0
+    "rooms": 18.0
    },
    {
     "d": "2026-12-17",
-    "rooms": 17.0
+    "rooms": 20.0
    },
    {
     "d": "2026-12-18",
-    "rooms": 17.0
+    "rooms": 20.0
    },
    {
     "d": "2026-12-19",
-    "rooms": 19.0
+    "rooms": 22.0
    },
    {
     "d": "2026-12-20",
@@ -279,7 +275,7 @@
    },
    {
     "d": "2026-12-26",
-    "rooms": 27.0
+    "rooms": 26.0
    },
    {
     "d": "2026-12-27",
@@ -287,11 +283,11 @@
    },
    {
     "d": "2026-12-28",
-    "rooms": 29.0
+    "rooms": 31.0
    },
    {
     "d": "2026-12-29",
-    "rooms": 28.0
+    "rooms": 29.0
    },
    {
     "d": "2026-12-30",
@@ -300,25 +296,29 @@
    {
     "d": "2026-12-31",
     "rooms": 30.0
+   },
+   {
+    "d": "2027-01-01",
+    "rooms": 30.0
    }
   ],
   "months": [
    {
     "name": "December",
-    "occ": 65.8,
-    "nights": 657,
+    "occ": 64.8,
+    "nights": 647,
     "note": "stayed + booked"
    },
    {
     "name": "January",
-    "occ": 53.4,
-    "nights": 530,
+    "occ": 53.1,
+    "nights": 527,
     "note": "on the books"
    },
    {
     "name": "February",
-    "occ": 19.1,
-    "nights": 171,
+    "occ": 19.5,
+    "nights": 175,
     "note": "on the books"
    }
   ],

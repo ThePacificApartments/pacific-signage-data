@@ -18,7 +18,7 @@
  "lastSold": 10.0,
  "lastAvail": 20.0,
  "mtdNights": 296.0,
- "snap": "2026-12-13",
+ "snap": "2026-12-14",
  "nights": [
   {
    "d": "2026-12-14",
@@ -38,7 +38,7 @@
   },
   {
    "d": "2026-12-18",
-   "rooms": 20.0
+   "rooms": 21.0
   },
   {
    "d": "2026-12-19",
@@ -62,7 +62,7 @@
   },
   {
    "d": "2026-12-24",
-   "rooms": 28.0
+   "rooms": 29.0
   },
   {
    "d": "2026-12-25",
@@ -102,20 +102,20 @@
   },
   {
    "d": "2027-01-03",
-   "rooms": 27.0
+   "rooms": 28.0
   }
  ],
  "months": [
   {
    "name": "December",
-   "occ": 68.6,
-   "nights": 678,
+   "occ": 68.8,
+   "nights": 680,
    "note": "stayed + booked"
   },
   {
    "name": "January",
-   "occ": 54.2,
-   "nights": 538,
+   "occ": 54.4,
+   "nights": 540,
    "note": "on the books"
   },
   {

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T16:01:03+00:00",
+ "generated": "2026-12-15T16:01:37+00:00",
  "source": "https://www.port-tauranga.co.nz/operations/cruise-ship-schedules/",
  "visits": [
   {
@@ -432,7 +432,7 @@
    "loa": 238,
    "gt": 66172,
    "date": "2027-02-22",
-   "eta": "04:40",
+   "eta": "09:10",
    "etd": "17:30",
    "pax": 1252,
    "line": "Oceania Cruises",

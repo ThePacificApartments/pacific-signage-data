@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T00:01",
+ "built": "2026-12-17T04:30",
  "housekeeping": [
   {
    "d": "2026-12-17",
@@ -244,14 +244,14 @@
  "hkAsOf": "2026-12-16",
  "midStay": "rms",
  "ops": {
-  "built": "2026-12-17T00:01",
+  "built": "2026-12-17T04:30",
   "audit": "2026-12-15",
   "auditLabel": "Tuesday 15 December",
   "day": "2026-12-16",
   "dayLabel": "Wed 16 Dec",
   "arriving": 14.0,
   "departing": 6.0,
-  "inHouse": 23.0,
+  "inHouse": null,
   "occTonight": 76.7,
   "ooo": 2.0,
   "inventory": 33,
@@ -263,19 +263,15 @@
   "lastSold": 15.0,
   "lastAvail": 31.0,
   "mtdNights": 324.0,
-  "snap": "2026-12-16",
+  "snap": "2026-12-17",
   "nights": [
    {
-    "d": "2026-12-16",
-    "rooms": 23.0
-   },
-   {
     "d": "2026-12-17",
-    "rooms": 23.0
+    "rooms": 25.0
    },
    {
     "d": "2026-12-18",
-    "rooms": 23.0
+    "rooms": 24.0
    },
    {
     "d": "2026-12-19",
@@ -287,15 +283,15 @@
    },
    {
     "d": "2026-12-21",
-    "rooms": 13.0
+    "rooms": 16.0
    },
    {
     "d": "2026-12-22",
-    "rooms": 15.0
+    "rooms": 17.0
    },
    {
     "d": "2026-12-23",
-    "rooms": 20.0
+    "rooms": 19.0
    },
    {
     "d": "2026-12-24",
@@ -323,7 +319,7 @@
    },
    {
     "d": "2026-12-30",
-    "rooms": 28.0
+    "rooms": 29.0
    },
    {
     "d": "2026-12-31",
@@ -348,25 +344,29 @@
    {
     "d": "2027-01-05",
     "rooms": 23.0
+   },
+   {
+    "d": "2027-01-06",
+    "rooms": 25.0
    }
   ],
   "months": [
    {
     "name": "December",
-    "occ": 71.4,
-    "nights": 710,
+    "occ": 69.9,
+    "nights": 695,
     "note": "stayed + booked"
    },
    {
     "name": "January",
-    "occ": 55.5,
-    "nights": 551,
+    "occ": 55.9,
+    "nights": 555,
     "note": "on the books"
    },
    {
     "name": "February",
-    "occ": 22.8,
-    "nights": 204,
+    "occ": 29.1,
+    "nights": 261,
     "note": "on the books"
    }
   ],

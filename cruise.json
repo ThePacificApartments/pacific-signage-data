@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T16:00:46+00:00",
+ "generated": "2026-12-18T16:00:48+00:00",
  "source": "https://www.port-tauranga.co.nz/operations/cruise-ship-schedules/",
  "visits": [
   {
@@ -7,8 +7,8 @@
    "loa": 181,
    "gt": 30277,
    "date": "2026-12-18",
-   "eta": "07:10",
-   "etd": "19:05",
+   "eta": "07:08",
+   "etd": "19:02",
    "pax": 702,
    "line": "Azamara",
    "img": "ships/azamara-pursuit.jpg"
@@ -338,17 +338,6 @@
    "pax": 702,
    "line": "Azamara",
    "img": "ships/azamara-quest.jpg"
-  },
-  {
-   "ship": "Asuka Ii",
-   "loa": 241,
-   "gt": 50444,
-   "date": "2027-02-09",
-   "eta": "05:40",
-   "etd": "17:00",
-   "pax": 960,
-   "line": "NYK Cruises",
-   "img": "ships/asuka-ii.jpg"
   },
   {
    "ship": "Regatta",

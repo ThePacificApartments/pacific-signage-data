@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T16:00:48+00:00",
+ "generated": "2026-12-19T16:00:49+00:00",
  "source": "https://www.port-tauranga.co.nz/operations/cruise-ship-schedules/",
  "visits": [
   {
@@ -18,8 +18,8 @@
    "loa": 213,
    "gt": 40844,
    "date": "2026-12-19",
-   "eta": "08:15",
-   "etd": "20:05",
+   "eta": "08:23",
+   "etd": "20:03",
    "pax": 623,
    "line": "Silversea",
    "img": "ships/silver-moon.jpg",

@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-21T16:00:54+00:00",
+ "generated": "2026-12-22T16:00:50+00:00",
  "source": "https://www.port-tauranga.co.nz/operations/cruise-ship-schedules/",
  "visits": [
-  {
-   "ship": "Azamara Pursuit",
-   "loa": 181,
-   "gt": 30277,
-   "date": "2026-12-20",
-   "eta": "05:54",
-   "etd": "16:30",
-   "pax": 702,
-   "line": "Azamara",
-   "img": "ships/azamara-pursuit.jpg"
-  },
   {
    "ship": "Anthem of the Seas",
    "loa": 347,
@@ -52,7 +41,7 @@
    "loa": 269,
    "gt": 75904,
    "date": "2027-01-02",
-   "eta": "05:05",
+   "eta": "04:55",
    "etd": "16:45",
    "pax": 2639,
    "line": "Norwegian Cruise Line",

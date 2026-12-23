@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T16:00:50+00:00",
+ "generated": "2026-12-23T16:01:29+00:00",
  "source": "https://www.port-tauranga.co.nz/operations/cruise-ship-schedules/",
  "visits": [
   {
@@ -7,7 +7,7 @@
    "loa": 347,
    "gt": 168666,
    "date": "2026-12-24",
-   "eta": "08:45",
+   "eta": "08:25",
    "etd": "20:00",
    "pax": 4905,
    "line": "Royal Caribbean",

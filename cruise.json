@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T16:01:29+00:00",
+ "generated": "2026-12-24T16:00:56+00:00",
  "source": "https://www.port-tauranga.co.nz/operations/cruise-ship-schedules/",
  "visits": [
   {
@@ -7,8 +7,8 @@
    "loa": 347,
    "gt": 168666,
    "date": "2026-12-24",
-   "eta": "08:25",
-   "etd": "20:00",
+   "eta": "08:28",
+   "etd": "20:06",
    "pax": 4905,
    "line": "Royal Caribbean",
    "img": "ships/anthem-of-the-seas.jpg"

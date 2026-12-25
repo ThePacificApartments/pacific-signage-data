@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T16:00:56+00:00",
+ "generated": "2026-12-25T16:00:51+00:00",
  "source": "https://www.port-tauranga.co.nz/operations/cruise-ship-schedules/",
  "visits": [
   {
@@ -64,7 +64,7 @@
    "loa": 290,
    "gt": 113573,
    "date": "2027-01-08",
-   "eta": "09:00",
+   "eta": "08:45",
    "etd": "20:15",
    "pax": 3784,
    "line": "Carnival Cruise Line",

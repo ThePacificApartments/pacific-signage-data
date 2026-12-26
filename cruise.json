@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-25T16:00:51+00:00",
+ "generated": "2026-12-26T16:02:03+00:00",
  "source": "https://www.port-tauranga.co.nz/operations/cruise-ship-schedules/",
  "visits": [
-  {
-   "ship": "Anthem of the Seas",
-   "loa": 347,
-   "gt": 168666,
-   "date": "2026-12-24",
-   "eta": "08:28",
-   "etd": "20:06",
-   "pax": 4905,
-   "line": "Royal Caribbean",
-   "img": "ships/anthem-of-the-seas.jpg"
-  },
   {
    "ship": "Grand Princess",
    "loa": 290,
@@ -75,8 +64,8 @@
    "loa": 224,
    "gt": 55254,
    "date": "2027-01-12",
-   "eta": "09:00",
-   "etd": "18:00",
+   "eta": "07:15",
+   "etd": "19:30",
    "pax": 754,
    "line": "Regent Seven Seas",
    "img": "ships/seven-seas-explorer.jpg"
@@ -86,8 +75,8 @@
    "loa": 224,
    "gt": 55254,
    "date": "2027-01-16",
-   "eta": "06:00",
-   "etd": "15:00",
+   "eta": "07:10",
+   "etd": "15:30",
    "pax": 754,
    "line": "Regent Seven Seas",
    "img": "ships/seven-seas-explorer.jpg"

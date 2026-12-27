@@ -1,106 +1,7 @@
 {
- "generated": "2026-12-06T22:08:46+00:00",
+ "generated": "2026-12-27T19:16:45+00:00",
  "source": "https://bayofplentynz.com/events/",
  "events": [
-  {
-   "title": "Shining Armour",
-   "start": "2026-12-08",
-   "when": "Tue 8 Dec · 6:30pm–7:30pm",
-   "venue": "Marlin Street, Mount Maunganui",
-   "desc": "Live Music, Live Dance, Interactive Dance, raffles Indie Pop Rock Hop Music from AJSCeleste. Music release.",
-   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2245367-957855-35.jpg?v=5",
-   "featured": false
-  },
-  {
-   "title": "Shamanic Sound Journey - Fire Ceremony and Cacao",
-   "start": "2026-12-09",
-   "when": "Wed 9 Dec · 6:30pm–9pm",
-   "venue": "Matapihi Station Road, Mount Maunganui",
-   "desc": "This is a two and a half hour Sacred Fire Ceremony and Shamanic Sound Journey with cacao.",
-   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2250700-960215-35.jpg",
-   "featured": false
-  },
-  {
-   "title": "Leavers '26 Official Pre-party",
-   "start": "2026-12-11",
-   "when": "Fri 11 Dec · 9pm–1am",
-   "venue": "Totara Street, Mount Maunganui",
-   "desc": "**Leavers '26 presents the official Pre-Party.",
-   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2242465-956631-7.png?v=2",
-   "featured": false
-  },
-  {
-   "title": "The Chris Cornell Collection",
-   "start": "2026-12-12",
-   "when": "Sat 12 Dec · 8pm–11:55pm",
-   "venue": "Totara Street, Mount Maunganui",
-   "desc": "**Mount Maunganui get ready!** Following last year's massive show, The Chris Cornell Collection are returning to the Totara St stage, even bigger!!!",
-   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2240333-955765-35.png?v=2",
-   "featured": false
-  },
-  {
-   "title": "MauaoPAC End of Year Student Concert",
-   "start": "2026-12-13",
-   "when": "Sun 13 Dec · 4pm–7pm",
-   "venue": "Totara Street, Mount Maunganui",
-   "desc": "**MauaoPAC & the Wright Family Foundation present the MauaoPAC End of Year Student Concert!** Welcome back to another round of musical action put on by the students at…",
-   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2240334-955766-35.png?v=2",
-   "featured": false
-  },
-  {
-   "title": "Albatross",
-   "start": "2026-12-17",
-   "when": "Thu 17 Dec · 8pm–11:55pm",
-   "venue": "Totara Street, Mount Maunganui",
-   "desc": "**Get ready for an electrifying night of Nepali rock as Albatross, one of Nepal’s most iconic rock bands, takes the stage in Tauranga!** Known for their powerful…",
-   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2247348-958660-7.png?v=2",
-   "featured": false
-  },
-  {
-   "title": "Rinse & Repeat 2026 Ft. the Upbeats",
-   "start": "2026-12-18",
-   "when": "Fri 18 Dec · 9pm–1am",
-   "venue": "Totara Street, Mount Maunganui",
-   "desc": "On at Totara Street in Mount Maunganui.",
-   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2249381-959616-7.jpg?v=2",
-   "featured": false
-  },
-  {
-   "title": "The Little Big Markets",
-   "start": "2026-12-19",
-   "when": "Sat 19 Dec · 9am–2pm",
-   "venue": "Mount Maunganui",
-   "desc": "Live music, coffee, street food, market stalls, workshops and games – a monthly market with great community vibes.",
-   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2227223-950137-35.png",
-   "featured": false
-  },
-  {
-   "title": "Joel Shadbolt & RnBeast",
-   "start": "2026-12-19",
-   "when": "Sat 19 Dec · 6pm–11:55pm",
-   "venue": "Totara Street, Mount Maunganui",
-   "desc": "**Joel Shadbolt & The RnBeast headline the Summer Kick-Off at Totara Street, Mount Maunganui on Saturday 19 December – a massive night of live music in Tauranga with The…",
-   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2240335-955767-35.png",
-   "featured": false
-  },
-  {
-   "title": "White Ferns v Bangladesh ODI",
-   "start": "2026-12-21",
-   "when": "Mon 21 Dec · 11am–10pm",
-   "venue": "Blake Park, Mount Maunganui",
-   "desc": "The summer. The excitement. The WHITE FERNS.",
-   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2252630-960989-35.jpg?v=3",
-   "featured": false
-  },
-  {
-   "title": "EVES Surfbreaker Triathlon",
-   "start": "2026-12-27",
-   "when": "Sun 27 Dec · 7am–11am",
-   "venue": "Marine Parade, Mount Maunganui",
-   "desc": "An iconic Mount event that turned 40 in 2024, with the swim leg in the surf at Main Beach.",
-   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2198004-939325-35.jpg?v=8",
-   "featured": false
-  },
   {
    "title": "Famous Last Words – New Year’s Eve",
    "start": "2026-12-31",
@@ -129,12 +30,30 @@
    "featured": true
   },
   {
+   "title": "The Little Big Markets",
+   "start": "2027-01-02",
+   "when": "Sat 2 Jan 2027 · 9am–2pm",
+   "venue": "Mount Maunganui",
+   "desc": "Live music, coffee, street food, market stalls, workshops and games – a monthly market with great community vibes.",
+   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2227223-950137-35.png",
+   "featured": false
+  },
+  {
    "title": "Daily J",
    "start": "2027-01-02",
    "when": "Sat 2 Jan 2027 · 8pm–1am",
    "venue": "Totara Street, Mount Maunganui",
    "desc": "**It's been a huge year for Daily J, but there's no place like home.** After embarking on their biggest tour yet across Australia, Canada, the UK and Europe, the boys…",
    "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2245561-957953-7.jpg?v=2",
+   "featured": false
+  },
+  {
+   "title": "Irah (UK)",
+   "start": "2027-01-03",
+   "when": "Sun 3 Jan 2027 · 9pm–1am",
+   "venue": "Totara Street, Mount Maunganui",
+   "desc": "**Raised around Brixton’s sound systems and shaped by his teenage years in Jamaica, IRAH brings dancehall flow and grime bite to UK drum & bass.",
+   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2254511-961727-35.png",
    "featured": false
   },
   {
@@ -183,6 +102,24 @@
    "featured": false
   },
   {
+   "title": "Landslide",
+   "start": "2027-01-29",
+   "when": "Fri 29 Jan 2027 · 8pm–11:30pm",
+   "venue": "Totara Street, Mount Maunganui",
+   "desc": "**Band members:** Andrea Clarke (Vocals) Dylan Storey (Guitar/vocals) Garin Keane (Keyboards/BV's) Lee Cooper (Bass/BV's) Gareth Scott (Drums) Deb Osborne (BV's) DOORS…",
+   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2255184-962030-35.png?v=2",
+   "featured": false
+  },
+  {
+   "title": "NO SCRUBS: 90s + Early 00s Party",
+   "start": "2027-01-30",
+   "when": "Sat 30 Jan 2027 · 8pm–11:55pm",
+   "venue": "Totara Street, Mount Maunganui",
+   "desc": "**SO TELL ME WHAT YOU WANT, WHAT YOU REALLY REALLY WANT** NO SCRUBS: 90s + Early 00s Party DOORS @ 8PM 18+** Calling all Barbie Girls, Teenage Dirtbags and All Stars…",
+   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2256427-962569-35.png?v=3",
+   "featured": false
+  },
+  {
    "title": "Calley Homes Womens Triathlon",
    "start": "2027-02-14",
    "when": "Sun 14 Feb 2027 · 7am–11am",
@@ -197,7 +134,7 @@
    "when": "Sun 14 Feb 2027 · 6pm–10pm",
    "venue": "Totara Street, Mount Maunganui",
    "desc": "Avalanche City is the musical project of New Zealand songwriter Dave Baxter, bringing together infectious melodies, heartfelt songwriting and a signature sound.",
-   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2252256-958948-35.png",
+   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2255523-958948-35.png",
    "featured": false
   },
   {
@@ -237,6 +174,15 @@
    "featured": false
   },
   {
+   "title": "8RO8",
+   "start": "2027-03-10",
+   "when": "Wed 10 Mar 2027 · 7:30pm–11:55pm",
+   "venue": "Totara Street, Mount Maunganui",
+   "desc": "**Aotearoa get ready 8RO8 is bringing his HAMMAJANG Tour to New Zealand for the first time!** Fresh off his sold-out US headline tour, the Oʻahu artist and producer…",
+   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2255181-962027-35.png?v=2",
+   "featured": false
+  },
+  {
    "title": "The Ten Tenors",
    "start": "2027-03-11",
    "when": "Thu 11 Mar 2027 · 7:30pm–9:45pm",
@@ -264,12 +210,30 @@
    "featured": false
   },
   {
+   "title": "BIC RUNGA Acoustic Tour",
+   "start": "2027-03-20",
+   "when": "Sat 20 Mar 2027 · 8pm–11:30pm",
+   "venue": "Totara Street, Mount Maunganui",
+   "desc": "**Bic Runga will tour regional Aotearoa in early 2027 with a run of solo acoustic shows, playing eight intimate venues between Kerikeri and Dunedin.** The tour draws on…",
+   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2254516-961729-35.png?v=2",
+   "featured": false
+  },
+  {
    "title": "Gin Wigmore - Beautiful Mess NZ Tour",
    "start": "2027-04-02",
    "when": "Fri 2 Apr 2027 · 8pm–11pm",
    "venue": "Totara Street, Mount Maunganui",
    "desc": "New Zealand music icon Gin Wigmore announces highly-anticipated live shows around Aotearoa celebrating her new album Beautiful Mess and vinyl releases of her classic…",
    "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2248812-959271-35.png",
+   "featured": false
+  },
+  {
+   "title": "Lloyd Spiegel",
+   "start": "2027-04-07",
+   "when": "Wed 7 Apr 2027 · 7pm–10:30pm",
+   "venue": "Totara Street, Mount Maunganui",
+   "desc": "**The iconic bluesman and one of Australia’s most revered live performers, Lloyd Spiegel, brings his world-famous guitar work, soulful voice, and deeply human…",
+   "image": "https://cdn.eventfinda.co.nz/uploads/events/transformed/2245595-957962-35.png?v=2",
    "featured": false
   }
  ]

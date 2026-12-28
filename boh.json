@@ -284,24 +284,24 @@
  "midStay": "rms",
  "ops": {
   "built": "2026-12-29T04:34",
-  "audit": "2026-12-27",
-  "auditLabel": "Sunday 27 December",
-  "day": "2026-12-28",
-  "dayLabel": "Mon 28 Dec",
+  "audit": "2026-12-28",
+  "auditLabel": "Monday 28 December",
+  "day": "2026-12-29",
+  "dayLabel": "Tue 29 Dec",
   "arriving": 13.0,
-  "departing": 12.0,
-  "inHouse": null,
-  "occTonight": 93.8,
+  "departing": 13.0,
+  "inHouse": 30.0,
+  "occTonight": 96.8,
   "ooo": 2.0,
   "inventory": 34,
   "occ": {
-   "last": 90.6,
-   "mtd": 71.7,
-   "next7": 92.0
+   "last": 93.8,
+   "mtd": 72.4,
+   "next7": 92.8
   },
-  "lastSold": 29.0,
+  "lastSold": 30.0,
   "lastAvail": 32.0,
-  "mtdNights": 627.0,
+  "mtdNights": 657.0,
   "snap": "2026-12-29",
   "nights": [
    {
@@ -392,8 +392,8 @@
   "months": [
    {
     "name": "December",
-    "occ": 71.6,
-    "nights": 718,
+    "occ": 74.6,
+    "nights": 748,
     "note": "stayed + booked"
    },
    {
@@ -410,10 +410,10 @@
    }
   ],
   "mtd": {
-   "guests": 829.0,
-   "bookings": 387.0,
+   "guests": 867.0,
+   "bookings": 401.0,
    "cancellations": 229.0,
-   "oooNights": 21.0
+   "oooNights": 23.0
   }
  }
 }

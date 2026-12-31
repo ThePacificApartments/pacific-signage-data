@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-30T16:00:53+00:00",
+ "generated": "2026-12-31T16:01:05+00:00",
  "source": "https://www.port-tauranga.co.nz/operations/cruise-ship-schedules/",
  "visits": [
-  {
-   "ship": "Grand Princess",
-   "loa": 290,
-   "gt": 107517,
-   "date": "2026-12-29",
-   "eta": "07:26",
-   "etd": "18:07",
-   "pax": 3006,
-   "line": "Princess Cruises",
-   "img": "ships/grand-princess.jpg"
-  },
   {
    "ship": "Viking Venus",
    "loa": 228,
@@ -141,8 +130,8 @@
    "loa": 306,
    "gt": 130818,
    "date": "2027-01-23",
-   "eta": "09:15",
-   "etd": "20:45",
+   "eta": "08:55",
+   "etd": "20:35",
    "pax": 3200,
    "line": "Celebrity Cruises",
    "img": "ships/celebrity-edge.jpg"

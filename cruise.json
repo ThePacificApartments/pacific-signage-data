@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T16:01:05+00:00",
+ "generated": "2027-01-01T16:01:04+00:00",
  "source": "https://www.port-tauranga.co.nz/operations/cruise-ship-schedules/",
  "visits": [
   {
@@ -7,8 +7,8 @@
    "loa": 228,
    "gt": 47842,
    "date": "2027-01-01",
-   "eta": "08:15",
-   "etd": "19:55",
+   "eta": "08:13",
+   "etd": "19:39",
    "pax": 954,
    "line": "Viking",
    "img": "ships/viking-venus.jpg",

@@ -1,23 +1,23 @@
 {
  "built": "2027-01-02T04:31",
- "audit": "2026-12-31",
- "auditLabel": "Thursday 31 December",
- "day": "2027-01-01",
- "dayLabel": "Fri 1 Jan",
- "arriving": 8.0,
- "departing": 9.0,
- "inHouse": null,
+ "audit": "2027-01-01",
+ "auditLabel": "Friday 1 January",
+ "day": "2027-01-02",
+ "dayLabel": "Sat 2 Jan",
+ "arriving": 15.0,
+ "departing": 16.0,
+ "inHouse": 30.0,
  "occTonight": 96.8,
  "ooo": 2.0,
  "inventory": 34,
  "occ": {
   "last": 96.9,
-  "mtd": 74.5,
-  "next7": 89.2
+  "mtd": 96.9,
+  "next7": 87.3
  },
  "lastSold": 31.0,
  "lastAvail": 32.0,
- "mtdNights": 748.0,
+ "mtdNights": 31.0,
  "snap": "2027-01-02",
  "nights": [
   {
@@ -107,28 +107,28 @@
  ],
  "months": [
   {
-   "name": "December",
-   "occ": 74.5,
-   "nights": 748,
-   "note": "stayed + booked"
-  },
-  {
    "name": "January",
-   "occ": 60.1,
-   "nights": 596,
-   "note": "on the books"
+   "occ": 63.2,
+   "nights": 627,
+   "note": "stayed + booked"
   },
   {
    "name": "February",
    "occ": 35.5,
    "nights": 318,
    "note": "on the books"
+  },
+  {
+   "name": "March",
+   "occ": 25.4,
+   "nights": 252,
+   "note": "on the books"
   }
  ],
  "mtd": {
-  "guests": 976.0,
-  "bookings": 417.0,
-  "cancellations": 241.0,
-  "oooNights": 30.0
+  "guests": 101.0,
+  "bookings": 8.0,
+  "cancellations": 1.0,
+  "oooNights": 2.0
  }
 }

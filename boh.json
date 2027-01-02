@@ -173,7 +173,7 @@
   "dayLabel": "Sun 3 Jan",
   "arriving": 8.0,
   "departing": 10.0,
-  "inHouse": 24.0,
+  "inHouse": 26.0,
   "occTonight": 83.9,
   "ooo": 4.0,
   "inventory": 34,
@@ -185,11 +185,11 @@
   "lastSold": 28.0,
   "lastAvail": 30.0,
   "mtdNights": 59.0,
-  "snap": "2027-01-02",
+  "snap": "2027-01-03",
   "nights": [
    {
     "d": "2027-01-03",
-    "rooms": 24.0
+    "rooms": 26.0
    },
    {
     "d": "2027-01-04",
@@ -217,7 +217,7 @@
    },
    {
     "d": "2027-01-10",
-    "rooms": 18.0
+    "rooms": 20.0
    },
    {
     "d": "2027-01-11",
@@ -225,11 +225,11 @@
    },
    {
     "d": "2027-01-12",
-    "rooms": 25.0
+    "rooms": 24.0
    },
    {
     "d": "2027-01-13",
-    "rooms": 21.0
+    "rooms": 20.0
    },
    {
     "d": "2027-01-14",
@@ -275,14 +275,14 @@
   "months": [
    {
     "name": "January",
-    "occ": 63.1,
-    "nights": 625,
+    "occ": 63.3,
+    "nights": 627,
     "note": "stayed + booked"
    },
    {
     "name": "February",
-    "occ": 35.5,
-    "nights": 318,
+    "occ": 35.7,
+    "nights": 320,
     "note": "on the books"
    },
    {
